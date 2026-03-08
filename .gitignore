@@ -1,0 +1,8 @@
+/build/
+/out/
+/.idea/
+/.vscode/
+*.swp
+*.zip
+*.tar.gz
+compile_commands.json
